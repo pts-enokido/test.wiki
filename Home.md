@@ -17,7 +17,3 @@
 
 ## ファイル共有
 - \\PTS123\share_neuron$
-
-* aaa
-1. bbb
-> 333
